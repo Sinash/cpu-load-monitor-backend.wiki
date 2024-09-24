@@ -17,7 +17,7 @@ This project is a Proof of Concept (POC) for a CPU Load Monitoring Web Applicati
 
 #### Key Features:
 - A real-time chart that updates every 10 seconds, displaying a **10-minute window** of CPU load data.
-- **Alerts** are triggered when:
+- Alerts are triggered when:
   - The CPU load exceeds **1** for more than **2 minutes**.
   - The CPU load drops below **1** after being high for more than 2 minutes.
 - Tracks CPU load **spikes** and **recovery occurrences**, along with their timestamps.
