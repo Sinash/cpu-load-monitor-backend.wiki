@@ -35,8 +35,8 @@ This project is a Proof of Concept (POC) for a CPU Load Monitoring Web Applicati
 #### API Endpoints:
 The following versioned API endpoints are exposed:
 1. **/api/v1/cpu-load**: Returns the current normalized CPU load data.
-2. **/api/v1/alerts**: Provides data on CPU load alerts.
-3. **/api/v1/history**: Supplies CPU load data over the past 10 minutes.
+2. **/api/v1/cpu-load-alerts**: Provides data on CPU load alerts.
+3. **/api/v1/cpu-load-history**: Supplies CPU load data over the past 10 minutes.
 
 ---
 
