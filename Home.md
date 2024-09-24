@@ -32,7 +32,17 @@ Allow users to customize CPU load thresholds per server.
 ### Alert Channels: 
 Extend alerts to multiple channels such as email, SMS, or even Slack notifications. This can be implemented using services like Twilio for SMS or AWS SNS for push notifications.
 
-## 4. Enhanced Monitoring and Fault Tolerance
-## 5. Security and Authentication
-## 6. Testing and CI/CD
+## 4. Circuit Breaker Pattern
+To prevent overwhelming the backend during high CPU loads or failures, I’d implement a circuit breaker pattern, which stops requests if the backend is under strain and retries later.
+
+## 5. Security and Authentication:
+Currently I have used only a basic auth to protect the backend-end. We could add in a JWT token based authentication including role based authentication. Also make sure the the basic securities are in place like serving through https, enabling helmet etc.
+## 6. CI/CD Pipeline
+Add CI/CD pipeline for streamlining the development and deployment process
 ## 7. User Experience (UX) Enhancements
+
+### Data Visualization Enhancements: 
+For production, the application could offer more sophisticated charts, such as customizable time ranges (e.g., last hour, last day) or the ability to zoom into specific periods of CPU load activity like we see in newRelic
+
+### Performance Optimization: 
+Optimize the frontend by implementing lazy loading for components and code splitting to reduce the application’s load time, especially when dealing with large amounts of historical data.
