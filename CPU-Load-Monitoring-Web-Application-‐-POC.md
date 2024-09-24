@@ -32,6 +32,9 @@ This project is a Proof of Concept (POC) for a CPU Load Monitoring Web Applicati
 #### System Module:
 - The built-in **os** module: Used to retrieve CPU load data.
 
+#### Support For API Versioning
+ - Have provided support for API Versioning for future use cases .
+
 #### API Endpoints:
 The following versioned API endpoints are exposed:
 1. **/api/v1/cpu-load**: Returns the current normalized CPU load data.
