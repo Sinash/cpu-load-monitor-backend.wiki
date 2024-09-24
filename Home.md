@@ -6,7 +6,7 @@ If we are to extending this CPU Load Monitoring application for production, seve
 In production, the application may need to handle data collection and alerting from multiple systems, not just a single computer. To achieve this:
 
 ### Distributed Monitoring: 
-Instead of monitoring only the local system, we could extend the backend to allow monitoring multiple machines across a network. This could be achieved using agents on each machine that send load data to a centralized server. We can also think about adding in a queuing service.
+Instead of monitoring only the local system, we could extend the backend to allow monitoring multiple machines across a network. This could be achieved using agents on each machine that send load data to a centralized server. We can also think about adding in a queuing service in front of the centralized server.
 
 ### Real-Time Data Updates: 
 Rather than relying on polling every 10 seconds, I would implement WebSockets for real-time updates. This would reduce the need for continuous polling and make the system more responsive, particularly when tracking heavy CPU load events.
@@ -31,3 +31,8 @@ Allow users to customize CPU load thresholds per server.
 
 ### Alert Channels: 
 Extend alerts to multiple channels such as email, SMS, or even Slack notifications. This can be implemented using services like Twilio for SMS or AWS SNS for push notifications.
+
+## 4. Enhanced Monitoring and Fault Tolerance
+## 5. Security and Authentication
+## 6. Testing and CI/CD
+## 7. User Experience (UX) Enhancements
