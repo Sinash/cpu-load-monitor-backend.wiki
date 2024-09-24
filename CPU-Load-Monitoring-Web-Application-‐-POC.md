@@ -60,8 +60,3 @@ The following versioned API endpoints are exposed:
 ### Testing Framework:
 - **Jest** is used to write and run tests for the alerting logic.
 
-### Test Cases:
-1. Simulate CPU load exceeding the threshold and verify that an alert is generated after the **2-minute** mark.
-2. Simulate CPU load dropping below the threshold and confirm that a recovery alert is generated after **2 minutes**.
-
----
