@@ -5,8 +5,11 @@ If we are to extending this CPU Load Monitoring application for production, seve
 ## 1. Scalability and Real-time Data Streaming
 In production, the application may need to handle data collection and alerting from multiple systems, not just a single computer. To achieve this:
 
-### Distributed Monitoring: Instead of monitoring only the local system, we could extend the backend to allow monitoring multiple machines across a network. This could be achieved using agents on each machine that send load data to a centralized server. We can also think about adding in a queuing service.
+### Distributed Monitoring: 
+Instead of monitoring only the local system, we could extend the backend to allow monitoring multiple machines across a network. This could be achieved using agents on each machine that send load data to a centralized server. We can also think about adding in a queuing service.
 
-### Real-Time Data Updates: Rather than relying on polling every 10 seconds, I would implement WebSockets for real-time updates. This would reduce the need for continuous polling and make the system more responsive, particularly when tracking heavy CPU load events.
+### Real-Time Data Updates: 
+Rather than relying on polling every 10 seconds, I would implement WebSockets for real-time updates. This would reduce the need for continuous polling and make the system more responsive, particularly when tracking heavy CPU load events.
 
-### Horizontal Scaling: Backend and Frontend services can be scaled horizontally using a containerized environment through dockerization and orchestration using Kubernetes, AWS Fargate, or Google Cloud Run. Multiple instances of the application can run concurrently through a Load Balancer to handle increased traffic or data load.
+### Horizontal Scaling: 
+Backend and Frontend services can be scaled horizontally using a containerized environment through dockerization and orchestration using Kubernetes, AWS Fargate, or Google Cloud Run. Multiple instances of the application can run concurrently through a Load Balancer to handle increased traffic or data load.
