@@ -23,3 +23,11 @@ Implement a time-series database such as to store CPU load data. This would enab
 ### Efficient Data Retention: 
 Configure data retention policies for efficient storage of long-term CPU load data. For instance, older data could be aggregated into hourly or daily summaries, reducing the storage footprint while maintaining useful insights.
 
+## 3. Improved Alerting and Notification System
+In production, more robust alerting would be necessary to ensure prompt notifications about CPU load issues:
+
+### Customizable Alert Thresholds: 
+Allow users to customize CPU load thresholds per server.
+
+### Alert Channels: 
+Extend alerts to multiple channels such as email, SMS, or even Slack notifications. This can be implemented using services like Twilio for SMS or AWS SNS for push notifications.
