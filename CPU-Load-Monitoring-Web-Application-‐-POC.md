@@ -1,5 +1,3 @@
-# CPU Load Monitoring Web Application - POC
-
 This project is a Proof of Concept (POC) for a CPU Load Monitoring Web Application that provides data visualization and alerting for high CPU loads.
 
 ---
