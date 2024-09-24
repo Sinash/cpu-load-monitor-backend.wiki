@@ -17,7 +17,9 @@ Backend and Frontend services can be scaled horizontally using a containerized e
 ## 2. Persistence and Historical Data
 Currently we keep data in memory, but production applications would require historical data to be stored in a database:
 
-Database for Historical Data: Implement a time-series database such as to store CPU load data. This would enable users to analyze CPU performance trends over time, beyond the 10-minute window across multiple servers.
+### Database for Historical Data: 
+Implement a time-series database such as to store CPU load data. This would enable users to analyze CPU performance trends over time, beyond the 10-minute window across multiple servers.
 
-Efficient Data Retention: Configure data retention policies for efficient storage of long-term CPU load data. For instance, older data could be aggregated into hourly or daily summaries, reducing the storage footprint while maintaining useful insights.
+### Efficient Data Retention: 
+Configure data retention policies for efficient storage of long-term CPU load data. For instance, older data could be aggregated into hourly or daily summaries, reducing the storage footprint while maintaining useful insights.
 
