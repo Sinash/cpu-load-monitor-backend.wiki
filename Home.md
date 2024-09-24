@@ -13,3 +13,11 @@ Rather than relying on polling every 10 seconds, I would implement WebSockets fo
 
 ### Horizontal Scaling: 
 Backend and Frontend services can be scaled horizontally using a containerized environment through dockerization and orchestration using Kubernetes, AWS Fargate, or Google Cloud Run. Multiple instances of the application can run concurrently through a Load Balancer to handle increased traffic or data load.
+
+## 2. Persistence and Historical Data
+Currently we keep data in memory, but production applications would require historical data to be stored in a database:
+
+Database for Historical Data: Implement a time-series database such as to store CPU load data. This would enable users to analyze CPU performance trends over time, beyond the 10-minute window across multiple servers.
+
+Efficient Data Retention: Configure data retention policies for efficient storage of long-term CPU load data. For instance, older data could be aggregated into hourly or daily summaries, reducing the storage footprint while maintaining useful insights.
+
